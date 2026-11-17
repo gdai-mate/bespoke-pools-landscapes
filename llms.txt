@@ -118,3 +118,33 @@ Send the property address, a rough idea of what you want and any inspiration pho
 - Paddington: https://bespokepoolsandlandscapes.com.au/project-paddington.html
 - Ferny Hills: https://bespokepoolsandlandscapes.com.au/project-ferny-hills.html
 - Ormiston: https://bespokepoolsandlandscapes.com.au/project-ormiston.html
+
+<!-- ai-mirror:start -->
+
+## Markdown copies of every page
+
+Every page on bespokepoolsandlandscapes.com.au has a plain markdown copy with the same content, for AI assistants.
+
+- [Careers — Work With Bespoke Pools & Landscapes, Brisbane](https://bespokepoolsandlandscapes.com.au/md/careers.md)
+- [Commercial Pools & Landscaping, Brisbane | Bespoke](https://bespokepoolsandlandscapes.com.au/md/commercial.md)
+- [Contact / Start a Project | Bespoke Pools & Landscapes, Brisbane](https://bespokepoolsandlandscapes.com.au/md/contact.md)
+- [Custom Concrete Pools, Brisbane | Bespoke Pools & Landscapes](https://bespokepoolsandlandscapes.com.au/md/custom.md)
+- [FAQ — Pool Building, Maintenance & What to Expect | Bespoke](https://bespokepoolsandlandscapes.com.au/md/faq.md)
+- [Pool Fencing & Glass Pool Fencing, Brisbane | Bespoke](https://bespokepoolsandlandscapes.com.au/md/fencing.md)
+- [Gallery — Our Pools & Landscapes, Brisbane | Bespoke](https://bespokepoolsandlandscapes.com.au/md/gallery.md)
+- [Bespoke Pools & Landscapes | Pool Builder & Landscaping Brisbane](https://bespokepoolsandlandscapes.com.au/md/index.md)
+- [Pool Landscaping & Outdoor Living, Brisbane | Bespoke](https://bespokepoolsandlandscapes.com.au/md/landscaping.md)
+- [Plunge Pools Brisbane | Official Plungie Partner | Bespoke](https://bespokepoolsandlandscapes.com.au/md/plunge.md)
+- [Pool Builders Inner & Eastern Brisbane | Bespoke Pools](https://bespokepoolsandlandscapes.com.au/md/pool-builder-brisbane-inner-east.md)
+- [Pool Builders Brisbane Northside | Bespoke Pools & Landscapes](https://bespokepoolsandlandscapes.com.au/md/pool-builder-brisbane-northside.md)
+- [Pool Builders Brisbane West & Hills District | Bespoke](https://bespokepoolsandlandscapes.com.au/md/pool-builder-brisbane-west.md)
+- [Pool Builders Moreton Bay & North Lakes | Bespoke Pools](https://bespokepoolsandlandscapes.com.au/md/pool-builder-moreton-bay.md)
+- [Pool Builders Redlands & Brisbane Bayside | Bespoke](https://bespokepoolsandlandscapes.com.au/md/pool-builder-redlands-bayside.md)
+- [Pool Builders Brisbane | Custom & Plunge Pools | Bespoke](https://bespokepoolsandlandscapes.com.au/md/pools.md)
+- [Our Process — How a Pool Build Runs | Bespoke, Brisbane](https://bespokepoolsandlandscapes.com.au/md/process.md)
+- [Custom Pool & Spa, Ferny Hills | Bespoke Pools & Landscapes](https://bespokepoolsandlandscapes.com.au/md/project-ferny-hills.md)
+- [Custom Pool & Landscaping, Ormiston | Bespoke Pools & Landscapes](https://bespokepoolsandlandscapes.com.au/md/project-ormiston.md)
+- [Custom Pool & Landscaping, Paddington | Bespoke Pools & Landscapes](https://bespokepoolsandlandscapes.com.au/md/project-paddington.md)
+- [Pool Renovations Brisbane | Northside & Southside | Bespoke](https://bespokepoolsandlandscapes.com.au/md/renovations.md)
+
+<!-- ai-mirror:end -->

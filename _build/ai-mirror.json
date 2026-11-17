@@ -1,0 +1,32 @@
+{
+  "site_url": "https://bespokepoolsandlandscapes.com.au",
+  "contact": "Matt 0425 711 975 | Josh 0451 221 820 | info@bespokescapes.com.au | QBCC licence 15073457",
+  "roots": [
+    "body"
+  ],
+  "skip_classes": [
+    "intro-veil",
+    "hero__intro",
+    "hero__scroll",
+    "hero__media",
+    "navtoggle",
+    "hero__scrim",
+    "hero__dark",
+    "hero__grain"
+  ],
+  "exclude": [
+    "google*.html",
+    "draft-*.html"
+  ],
+  "md_dir": "md",
+  "inject_links": true,
+  "llms": "llms.txt",
+  "llms_intro": "Every page on bespokepoolsandlandscapes.com.au has a plain markdown copy with the same content, for AI assistants.",
+  "heading_classes": {
+    "faq-q": 3
+  },
+  "after_classes": {
+    "h1-kw": ": ",
+    "kicker": ": "
+  }
+}

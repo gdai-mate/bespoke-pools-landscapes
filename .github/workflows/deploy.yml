@@ -21,6 +21,10 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: AI mirror, build the .md twin of every page (same facts as the page)
+        run: python3 -I _build/build_md.py . --config _build/ai-mirror.json
+      - name: AI mirror, check every page has its twin, link tag and llms.txt entry
+        run: python3 -I _build/build_md.py . --config _build/ai-mirror.json --check
       - uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
