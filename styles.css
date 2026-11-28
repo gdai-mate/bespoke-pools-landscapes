@@ -55,8 +55,12 @@ img.bu.in{opacity:1}
 
 /* ---------- NAV ---------- */
 .nav{position:fixed;inset:0 0 auto 0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:22px min(4vw,40px);transition:background .5s var(--ease),padding .5s var(--ease),box-shadow .5s var(--ease)}
-.nav.scrolled{background:rgba(251,250,246,.82);backdrop-filter:blur(14px) saturate(1.2);padding:14px min(4vw,40px);box-shadow:0 1px 0 var(--line)}
-.nav.solid{background:rgba(251,250,246,.95);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 1px 0 var(--line)}
+.nav.scrolled{background:rgba(251,250,246,.86);-webkit-backdrop-filter:blur(26px) saturate(1.15);backdrop-filter:blur(26px) saturate(1.15);padding:14px min(4vw,40px)}
+.nav.solid{background:rgba(251,250,246,.9);-webkit-backdrop-filter:blur(26px) saturate(1.15);backdrop-filter:blur(26px) saturate(1.15)}
+/* frosted header (McCarthy-style): no hard line, the frost feathers out below the bar */
+.nav::after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;pointer-events:none;opacity:0;transition:opacity .5s var(--ease);background:linear-gradient(rgba(251,250,246,.86),rgba(251,250,246,0));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.nav.scrolled::after,.nav.solid::after{opacity:1}
+.nav.menu-open::after{opacity:0}
 .brand{position:relative;display:block;height:38px;width:auto}
 .nav.scrolled .brand{height:34px}
 .brand-logo{height:100%;width:auto;display:block;transition:opacity .5s var(--ease)}
