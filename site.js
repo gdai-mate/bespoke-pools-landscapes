@@ -70,6 +70,7 @@
       <div class="footer__bar">
         <span>© 2026 Bespoke Pools &amp; Landscapes. QBCC 15073457, licensed &amp; insured.</span>
         <span>Custom concrete pools · Plunge pools · Fencing · Landscaping · Brisbane</span>
+        <span>Website by <a href="https://gdaimate.com/" style="color:inherit;text-decoration:underline;text-underline-offset:2px">G'dai Mate</a></span>
       </div>
     </div>
   </footer>`;
